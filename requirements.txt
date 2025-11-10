@@ -1,0 +1,5 @@
+gradio
+tensorflow
+ultralytics
+opencv-python-headless
+pyserial
