@@ -13,5 +13,5 @@ short_description: This model predicts whether the food is rotten or not.
 The project is deployed on hugging face in working condition.
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
 
-Live working Project Link : [GitHub](https://huggingface.co/spaces/sakrit28/Food_Status_Classification)
+Live working Project Link : [HuggingFace](https://huggingface.co/spaces/sakrit28/Food_Status_Classification)
 
